@@ -1,7 +1,6 @@
 Welcome to the noregex wiki!
 Le chaier des charges
 
-
 No Regex
 DIRECTION DE PROJET
 Toutes les données courantes du projet et les coordonnées des personnes ressources doivent être indiquées ici.
