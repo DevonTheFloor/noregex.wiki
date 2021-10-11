@@ -1,11 +1,11 @@
 Welcome to the noregex wiki!   
 Le chaier des charges
 
-No Regex
-DIRECTION DE PROJET
-Toutes les données courantes du projet et les coordonnées des personnes ressources doivent être indiquées ici.
-•Nom du projet : No Regex
-• type du projet : application web
+No Regex   
+DIRECTION DE PROJET   
+Toutes les données courantes du projet et les coordonnées des personnes ressources doivent être indiquées ici.   
+•Nom du projet : No Regex   
+• type du projet : application web   
 •Date de livraison : sous 3 mois.
 
 
