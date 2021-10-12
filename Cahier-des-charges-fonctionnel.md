@@ -6,7 +6,7 @@
 ## Contexte et définitions du projet
 **Le besoin** : Aucune solution n’existe (ou très peu) pour l’élaboration de regex « no-code ».
 
-**Le projet** : Concevoir la première version d’une interface utilisateur, permettant de construire des regex, par le biais de différentes propositions (bouton et/ou checkbox), conditionnées par les décisions/actions précédentes.
+**Le projet** : Concevoir la première version d'une appli web permettant de construire via l'interface utilisateur des regex.
 
 ## Objectif du projet
 **Utilitaire** : Permettre aux utilisateurs de construire une regex viable, par le biais d’enchevêtrement d’actions conditionnées.
