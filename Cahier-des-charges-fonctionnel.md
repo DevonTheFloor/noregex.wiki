@@ -1,4 +1,4 @@
-## Direction du projet : 
+## Direction du projet 
 * Nom: No Regex
 * Type: application web
 * Date de lancement: --/--/---
@@ -36,17 +36,17 @@ L’ensemble des membres de l’équipe pourra mesurer l’avancement du projet 
 
 ## Contraintes
 * Contraintes technologiques : 
- * Vue v.2 implanté via Vue-CLI (on prévoit un store, et le router ?),
- * Sass,
- * Librairie [Jest](https://jestjs.io/fr/)
+  * Vue v.2 implanté via Vue-CLI (on prévoit un store, et le router ?),
+  * Sass,
+  * Librairie [Jest](https://jestjs.io/fr/)
 * Contraintes de développement/organisationnelle : 
- * Développer en [TDD](https://fr.wikipedia.org/wiki/Test_driven_development), 
- * Utiliser la méthodologie [AGILE](https://fr.wikipedia.org/wiki/M%C3%A9thode_agile) pour la gestion du projet ([SCRUM](https://fr.wikipedia.org/wiki/Scrum_(d%C3%A9veloppement)) ?)
- * Développement [CI/CD](https://www.redhat.com/fr/topics/devops/what-is-ci-cd) (utilisation d’une [Pipeline](https://www.redhat.com/fr/topics/devops/what-cicd-pipeline))
- * Utiliser le modèle de branche [git-flow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow) (l’utilisation de [l’outils/plugin](https://git-flow.readthedocs.io/fr/latest/presentation.html) est à la convenance de chacun)
+  * Développer en [TDD](https://fr.wikipedia.org/wiki/Test_driven_development), 
+  * Utiliser la méthodologie [AGILE](https://fr.wikipedia.org/wiki/M%C3%A9thode_agile) pour la gestion du projet ([SCRUM](https://fr.wikipedia.org/wiki/Scrum_(d%C3%A9veloppement)) ?)
+  * Développement [CI/CD](https://www.redhat.com/fr/topics/devops/what-is-ci-cd) (utilisation d’une [Pipeline](https://www.redhat.com/fr/topics/devops/what-cicd-pipeline))
+  * Utiliser le modèle de branche [git-flow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow) (l’utilisation de [l’outils/plugin](https://git-flow.readthedocs.io/fr/latest/presentation.html) est à la convenance de chacun)
 * Contraintes de temps :
- * Date de livraison : 3 mois
+  * Date de livraison : 3 mois
 
-## Approbations :
+## Approbations
 * Qui : L’ensemble de l’équipe sous couvert de l’avis du chef de projet
 * Comment : Faire des reviews de code ?
