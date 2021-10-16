@@ -48,5 +48,5 @@ L’ensemble des membres de l’équipe pourra mesurer l’avancement du projet 
   * Date de livraison : 3 mois
 
 ## Approbations
-* Qui : L’ensemble de l’équipe sous couvert de l’avis du chef de projet
+* Qui : L’ensemble de l’équipe sous couvert de l’avis du Product Owner
 * Comment : Faire des reviews de code ?
